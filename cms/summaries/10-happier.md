@@ -13,7 +13,7 @@ f_attribution-note: >-
   The original page credits Brittnei Berrisford. The export links this review to
   the Brittnei Gaudio profile; this historical name variation remains under
   review.
-f_original-amazon-url: 'https://www.amazon.com/dp/0062265431/?tag=gooseducmedi-20'
+f_original-amazon-url: 'https://www.amazon.com/dp/0062265431/?tag=actionableb08-20'
 f_original-contributor-name: Brittnei Berrisford
 ---
 > "As best as I could understand it, the Buddha’s main thesis was that in a world where everything is constantly changing, we suffer because we cling to things that won’t last"

@@ -91,29 +91,32 @@
     {
       "input": "cms/blog/bestseller-fridays---august-10-2012.md",
       "title": "BESTSELLER FRIDAYS – August 10, 2012",
-      "bodySha256": "79bf35bac469720f8f3ad73362177f2a6e03ab275cd3f1ade353aa43150660ac",
+      "bodySha256": "196e45c122c295566ca4730a5d8897598b729ea5d08851ff64a655ed5e332e71",
       "sourceCandidateSha256": "79bf35bac469720f8f3ad73362177f2a6e03ab275cd3f1ade353aa43150660ac",
       "sourceId": "62",
       "sourceUrl": "https://www.actionablebooks.com/en-ca/blog/bestseller-fridays-august-10-2012/",
-      "sourceHtmlSha256": "1fb180d0123aace64f06f535d6be6a565b3d0c14a239559485887d0c8945b409"
+      "sourceHtmlSha256": "1fb180d0123aace64f06f535d6be6a565b3d0c14a239559485887d0c8945b409",
+      "affiliateTagMigration": "Replaced legacy gooseducmedi-20 Amazon affiliate tag with actionableb08-20 on 2026-12-02."
     },
     {
       "input": "cms/blog/bestseller-fridays---july-13-2012.md",
       "title": "BESTSELLER FRIDAYS – July 13, 2012",
-      "bodySha256": "2b53a9f8e3312999d2e59bcd887a75beb0e671ed7407299b53f2a239798d8acb",
+      "bodySha256": "f20aeaf42bb4efa1d5fc2f20133e09f82103045a34c6b45ca5ac010dcf74a65c",
       "sourceCandidateSha256": "2b53a9f8e3312999d2e59bcd887a75beb0e671ed7407299b53f2a239798d8acb",
       "sourceId": "67",
       "sourceUrl": "https://www.actionablebooks.com/en-ca/blog/bestseller-fridays-july-13-2012/",
-      "sourceHtmlSha256": "46b8eec6d56d2586aa811a02ce7530301a073dc5891be48e7eb4ae02e815a47c"
+      "sourceHtmlSha256": "46b8eec6d56d2586aa811a02ce7530301a073dc5891be48e7eb4ae02e815a47c",
+      "affiliateTagMigration": "Replaced legacy gooseducmedi-20 Amazon affiliate tag with actionableb08-20 on 2026-12-02."
     },
     {
       "input": "cms/blog/bestseller-fridays---november-2-2012.md",
       "title": "Bestseller Fridays – November 2, 2012",
-      "bodySha256": "fa843b4fe2c8e5c24a3d0f425cc5d1d692e4f3cd90aa6bf8dccc6ab5efbf858f",
+      "bodySha256": "07b04d653c69919a197164d3a229b73f6993141b04f3ea287490983acd1e4a58",
       "sourceCandidateSha256": "fa843b4fe2c8e5c24a3d0f425cc5d1d692e4f3cd90aa6bf8dccc6ab5efbf858f",
       "sourceId": "82",
       "sourceUrl": "https://www.actionablebooks.com/en-ca/blog/bestseller-fridays-november-2-2012/",
-      "sourceHtmlSha256": "7c47efd4306543df623a603a675f768632c049545503d93d7f792064aba1dacf"
+      "sourceHtmlSha256": "7c47efd4306543df623a603a675f768632c049545503d93d7f792064aba1dacf",
+      "affiliateTagMigration": "Replaced legacy gooseducmedi-20 Amazon affiliate tag with actionableb08-20 on 2026-12-02."
     },
     {
       "input": "cms/blog/q-amp-a-with-laurence-vincent.md",
@@ -254,12 +257,13 @@
     {
       "input": "cms/blog/readers-choice-december-2.md",
       "title": "Readers’ Choice – December",
-      "bodySha256": "c7d11cd7c73cf0f7dca5340cf688390ef3bc8d4685aad73eafa7842046b5d945",
+      "bodySha256": "ef782407ec1266a94e90da7344083c8e4523787feca97785f2453650f7bdf020",
       "sourceCandidateSha256": "c7d11cd7c73cf0f7dca5340cf688390ef3bc8d4685aad73eafa7842046b5d945",
       "sourceId": "345",
       "sourceUrl": "https://www.actionablebooks.com/en-ca/blog/readers-choice-december-2/",
       "sourceHtmlSha256": "b9de7352f848969e5924f3ed49bedcb9008dd8d19b53c69315c0030713f25253",
-      "formerBodySha256": "80171b4b971cecb19eb75cf75295f7c258952e58bf736f6a8353d33444411c21"
+      "formerBodySha256": "80171b4b971cecb19eb75cf75295f7c258952e58bf736f6a8353d33444411c21",
+      "affiliateTagMigration": "Replaced legacy gooseducmedi-20 Amazon affiliate tag with actionableb08-20 on 2026-12-02."
     },
     {
       "input": "cms/blog/readers-choice-january-2.md",

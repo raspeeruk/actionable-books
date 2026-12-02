@@ -187,3 +187,20 @@ test('original body images are local, correctly escaped, dimensioned and real fi
     }
   }
 });
+
+test('no archive record retains the legacy gooseducmedi-20 Amazon affiliate tag', () => {
+  for (const record of library.records) {
+    assert.doesNotMatch(record.html, /gooseducmedi-20/i, record.url);
+    assert.doesNotMatch(String(record.purchaseUrl || ''), /gooseducmedi-20/i, record.url);
+    assert.doesNotMatch(String(record.data['f_original-amazon-url'] || ''), /gooseducmedi-20/i, record.url);
+  }
+  for (const blogUrl of [
+    '/blog/bestseller-fridays-august-17-2012/',
+    '/blog/bestseller-fridays---august-10-2012/',
+    '/blog/bestseller-fridays---july-13-2012/',
+    '/blog/bestseller-fridays---november-2-2012/',
+    '/blog/readers-choice-december-2/',
+  ]) {
+    assert.match(library.byUrl[blogUrl].html, /[?&](?:amp;)?tag=actionableb08-20/, blogUrl);
+  }
+});

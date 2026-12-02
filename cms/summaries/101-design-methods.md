@@ -9,7 +9,7 @@ f_category-3: cms/summary-categories/innovative-thinking.md
 f_original-url: 'https://www.actionablebooks.com/en-ca/summaries/101-design-methods/'
 layout: '[summaries].html'
 tags: summaries
-f_original-amazon-url: 'https://www.amazon.com/dp/1118083466/?tag=gooseducmedi-20'
+f_original-amazon-url: 'https://www.amazon.com/dp/1118083466/?tag=actionableb08-20'
 ---
 > "Innovation has arrived, and it has made a huge splash in the world of business.  Except that it hasn’t."
 > 

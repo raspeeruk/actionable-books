@@ -10,7 +10,7 @@ f_original-url: >-
   https://www.actionablebooks.com/en-ca/summaries/13-things-mentally-strong-people-dont-do/
 layout: '[summaries].html'
 tags: summaries
-f_original-amazon-url: 'https://www.amazon.com/dp/0062358294/?tag=gooseducmedi-20'
+f_original-amazon-url: 'https://www.amazon.com/dp/0062358294/?tag=actionableb08-20'
 ---
 > "Developing mental strength is about improving your ability to regulate your emotions, manage your thoughts, and behave in a positive manner, despite your circumstances."
 > 

@@ -9,7 +9,7 @@ f_category-3: cms/summary-categories/self-management.md
 f_original-url: 'https://www.actionablebooks.com/en-ca/summaries/18-minutes/'
 layout: '[summaries].html'
 tags: summaries
-f_original-amazon-url: 'https://www.amazon.com/dp/0446583405/?tag=gooseducmedi-20'
+f_original-amazon-url: 'https://www.amazon.com/dp/0446583405/?tag=actionableb08-20'
 ---
 > "Knowing what outcome you want will enable you to focus on what matters and escape the whirlwind of activity that too often leads nowhere fast."
 > 

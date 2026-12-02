@@ -9,7 +9,7 @@ f_category-3: cms/summary-categories/self-management.md
 f_original-url: 'https://www.actionablebooks.com/en-ca/summaries/168-hours/'
 layout: '[summaries].html'
 tags: summaries
-f_original-amazon-url: 'https://www.amazon.com/dp/159184410X/?tag=gooseducmedi-20'
+f_original-amazon-url: 'https://www.amazon.com/dp/159184410X/?tag=actionableb08-20'
 ---
 > "It turns out that there is a fundamental flaw in the data used to support the claim that we suffer from time poverty and overwork: we lie."
 > 
