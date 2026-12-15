@@ -12,7 +12,7 @@ tags: summaries
 f_image:
   url: /assets/external/65d7535d69a1f40674f1c0bd_outsource-or-else.jpeg
   alt: Outsource or Else! book cover
-f_original-amazon-url: 'https://www.amazon.com/dp/B01DQ3RDOS/?tag=gooseducmedi-20'
+f_original-amazon-url: 'https://www.amazon.com/dp/B01DQ3RDOS/?tag=actionableb08-20'
 ---
 > "Everything you invest in hiring a good outsourcing team will return to you threefold."
 > 
